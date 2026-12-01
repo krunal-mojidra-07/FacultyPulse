@@ -1,0 +1,795 @@
+/* =========================================================
+   DASHBOARD
+   ========================================================= */
+
+.dashboard-page {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 1.15rem;
+}
+
+
+/* =========================================================
+   DASHBOARD HEADER
+   ========================================================= */
+
+.dashboard-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  margin-bottom: 0.15rem;
+}
+
+.dashboard-header h1 {
+  margin: 0 0 0.25rem;
+
+  font-size: clamp(1.45rem, 3vw, 1.8rem);
+}
+
+.dashboard-header p {
+  margin: 0;
+
+  font-size: 0.85rem;
+}
+
+.dashboard-header-badge {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 0.45rem;
+
+  padding: 0.45rem 0.7rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+
+  background: var(--color-surface);
+
+  color: var(--color-muted);
+
+  font-size: 0.72rem;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.dashboard-header-badge::before {
+  content: "";
+
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: var(--color-success);
+
+  box-shadow:
+    0 0 0 3px var(--color-success-tint);
+}
+
+
+/* =========================================================
+   KPI AREA
+   ========================================================= */
+
+.kpi-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 1rem;
+
+  margin: 0;
+}
+
+.kpi-card {
+  min-width: 0;
+
+  min-height: 138px;
+
+  justify-content: center;
+
+  padding: 1.2rem 1.25rem;
+}
+
+.kpi-card.kpi-success {
+  border-top-width: 3px;
+}
+
+.kpi-card.kpi-warning {
+  border-top-width: 3px;
+}
+
+.kpi-value {
+  max-width: 100%;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+.kpi-sublabel {
+  margin-top: 0.15rem;
+}
+
+
+/* =========================================================
+   RANKING NOTE
+   ========================================================= */
+
+.threshold-note {
+  display: flex;
+  align-items: center;
+
+  min-height: 38px;
+
+  margin: 0;
+
+  padding: 0.65rem 0.85rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+
+  background: var(--color-surface);
+
+  color: var(--color-muted);
+
+  font-size: 0.76rem;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   SENTIMENT + INSIGHTS SECTION
+   ========================================================= */
+
+.sentiment-section {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.15fr)
+    minmax(0, 0.85fr);
+
+  gap: 1rem;
+
+  width: 100%;
+}
+
+.sentiment-section > * {
+  min-width: 0;
+}
+
+
+/* =========================================================
+   SENTIMENT CARD
+   ========================================================= */
+
+.sentiment-layout {
+  display: grid;
+
+  grid-template-columns:
+    180px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 1.25rem;
+
+  min-height: 185px;
+}
+
+
+/* =========================================================
+   DONUT CHART
+   ========================================================= */
+
+.sentiment-chart {
+  position: relative;
+
+  width: 180px;
+  height: 180px;
+
+  min-width: 180px;
+  min-height: 180px;
+}
+
+.sentiment-chart
+.recharts-responsive-container {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.sentiment-chart-center {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 75px;
+  height: 75px;
+
+  pointer-events: none;
+}
+
+.sentiment-chart-center strong {
+  display: block;
+
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: 1.4rem;
+
+  line-height: 1.1;
+
+  font-weight: 800;
+}
+
+.sentiment-chart-center span {
+  display: block;
+
+  margin-top: 0.2rem;
+
+  color: var(--color-muted);
+
+  font-size: 0.68rem;
+
+  line-height: 1.2;
+}
+
+
+/* =========================================================
+   SENTIMENT DETAILS
+   ========================================================= */
+
+.sentiment-details {
+  display: flex;
+
+  flex-direction: column;
+
+  width: 100%;
+
+  gap: 0.1rem;
+}
+
+.sentiment-detail-row {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  width: 100%;
+
+  min-height: 39px;
+
+  padding: 0.4rem 0.5rem;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sentiment-detail-row:last-child {
+  border-bottom: none;
+}
+
+.sentiment-detail-label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.5rem;
+
+  color: var(--color-text);
+
+  font-size: 0.8rem;
+
+  white-space: nowrap;
+}
+
+.sentiment-detail-value {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 0.65rem;
+
+  white-space: nowrap;
+}
+
+.sentiment-detail-value strong {
+  display: inline-block;
+
+  min-width: 24px;
+
+  color: var(--color-text);
+
+  font-size: 0.86rem;
+
+  font-weight: 800;
+
+  text-align: right;
+}
+
+.sentiment-detail-value span {
+  display: inline-block;
+
+  min-width: 40px;
+
+  color: var(--color-muted);
+
+  font-size: 0.72rem;
+
+  text-align: right;
+}
+
+
+/* =========================================================
+   SENTIMENT DOTS
+   ========================================================= */
+
+.sentiment-dot {
+  display: inline-block;
+
+  width: 8px;
+  height: 8px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+}
+
+.sentiment-dot-positive {
+  background: var(--color-success);
+}
+
+.sentiment-dot-negative {
+  background: var(--color-danger, #c74747);
+}
+
+.sentiment-dot-mixed {
+  background: var(--color-warning, #b87a16);
+}
+
+.sentiment-dot-neutral {
+  background: #65758b;
+}
+
+
+/* =========================================================
+   SENTIMENT DISTRIBUTION BAR
+   ========================================================= */
+
+.sentiment-distribution {
+  width: 100%;
+
+  margin-top: 0.85rem;
+}
+
+.sentiment-bar {
+  display: flex;
+
+  width: 100%;
+  height: 8px;
+
+  overflow: hidden;
+
+  border-radius: 999px;
+
+  background: var(--color-border);
+}
+
+.sentiment-bar-positive {
+  height: 100%;
+
+  background: var(--color-success);
+
+  transition: width 0.3s ease;
+}
+
+.sentiment-bar-negative {
+  height: 100%;
+
+  background: var(--color-danger, #c74747);
+
+  transition: width 0.3s ease;
+}
+
+.sentiment-bar-mixed {
+  height: 100%;
+
+  background: var(--color-warning, #b87a16);
+
+  transition: width 0.3s ease;
+}
+
+.sentiment-bar-neutral {
+  height: 100%;
+
+  background: #65758b;
+
+  transition: width 0.3s ease;
+}
+
+
+/* =========================================================
+   ANALYTICS INSIGHTS
+   ========================================================= */
+
+.insights-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 0.6rem;
+
+  width: 100%;
+}
+
+.insight-item {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 0.65rem;
+
+  width: 100%;
+
+  padding: 0.65rem 0.7rem;
+
+  border: 1px solid var(--color-border);
+
+  border-radius: 9px;
+
+  background: var(--color-surface);
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.insight-item:hover {
+  transform: translateY(-1px);
+
+  border-color: var(--color-primary);
+}
+
+.insight-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 29px;
+  height: 29px;
+
+  flex-shrink: 0;
+
+  border-radius: 8px;
+
+  background: var(--color-primary-tint);
+
+  color: var(--color-primary);
+
+  font-size: 0.82rem;
+
+  font-weight: 800;
+}
+
+.insight-content {
+  min-width: 0;
+
+  flex: 1;
+}
+
+.insight-title {
+  margin: 0 0 0.15rem;
+
+  color: var(--color-text);
+
+  font-size: 0.76rem;
+
+  line-height: 1.3;
+
+  font-weight: 800;
+}
+
+.insight-text {
+  margin: 0;
+
+  color: var(--color-muted);
+
+  font-size: 0.71rem;
+
+  line-height: 1.45;
+}
+
+.insight-text strong {
+  color: var(--color-text);
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   MAIN DASHBOARD GRID
+   ========================================================= */
+
+.dashboard-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.55fr)
+    minmax(320px, 0.85fr);
+
+  gap: 1rem;
+}
+
+.dashboard-grid > * {
+  min-width: 0;
+}
+
+
+/* =========================================================
+   CARD IMPROVEMENTS
+   ========================================================= */
+
+.dashboard-grid .card {
+  min-width: 0;
+
+  overflow: hidden;
+
+  padding: 1.2rem;
+}
+
+.dashboard-grid .card-header {
+  margin-bottom: 0.9rem;
+
+  padding-bottom: 0.8rem;
+}
+
+.dashboard-grid .card-title {
+  font-size: 1rem;
+}
+
+.dashboard-grid .card-subtitle {
+  font-size: 0.78rem;
+}
+
+
+/* =========================================================
+   TABLES
+   ========================================================= */
+
+.dashboard-grid .table-scroll {
+  width: 100%;
+
+  overflow-x: auto;
+
+  overflow-y: hidden;
+
+  scrollbar-width: thin;
+}
+
+.dashboard-grid .data-table {
+  min-width: 650px;
+}
+
+.dashboard-grid .data-table th,
+.dashboard-grid .data-table td {
+  padding: 0.7rem 0.65rem;
+}
+
+.dashboard-grid .data-table th {
+  font-size: 0.69rem;
+}
+
+.dashboard-grid .data-table td {
+  font-size: 0.82rem;
+}
+
+
+/* Faculty table gets more width */
+
+.dashboard-grid > :first-child .data-table {
+  min-width: 760px;
+}
+
+
+/* Parameter table */
+
+.dashboard-grid > :nth-child(2) .data-table {
+  min-width: 430px;
+}
+
+.dashboard-grid > :nth-child(2) .mini-bar-track {
+  width: 105px;
+}
+
+
+/* =========================================================
+   FACULTY NAME
+   ========================================================= */
+
+.dashboard-grid .name-cell {
+  gap: 0.55rem;
+}
+
+.dashboard-grid .avatar-badge {
+  width: 31px;
+  height: 31px;
+
+  font-size: 0.66rem;
+}
+
+
+/* =========================================================
+   CHART CARDS
+   ========================================================= */
+
+.dashboard-grid > :nth-child(3),
+.dashboard-grid > :nth-child(4) {
+  min-height: 340px;
+}
+
+.dashboard-grid > :nth-child(3) {
+  grid-column: 1;
+}
+
+.dashboard-grid > :nth-child(4) {
+  grid-column: 2;
+}
+
+.dashboard-grid .recharts-responsive-container {
+  margin-top: 0.25rem;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.dashboard-page > .empty-state {
+  margin-top: 1rem;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .kpi-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .sentiment-section {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-grid > :nth-child(3),
+  .dashboard-grid > :nth-child(4) {
+    grid-column: auto;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+  .dashboard-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .dashboard-header-badge {
+    align-self: flex-start;
+  }
+
+  .kpi-grid {
+    grid-template-columns: 1fr;
+
+    gap: 0.75rem;
+  }
+
+  .kpi-card {
+    min-height: 115px;
+  }
+
+
+  /* -----------------------------------------------
+     SENTIMENT MOBILE
+     ----------------------------------------------- */
+
+  .sentiment-layout {
+    grid-template-columns: 1fr;
+
+    justify-items: center;
+
+    gap: 0.75rem;
+
+    min-height: auto;
+  }
+
+  .sentiment-chart {
+    width: 165px;
+    height: 165px;
+
+    min-width: 165px;
+    min-height: 165px;
+  }
+
+  .sentiment-details {
+    width: 100%;
+  }
+
+
+  /* -----------------------------------------------
+     DASHBOARD GRID
+     ----------------------------------------------- */
+
+  .dashboard-grid {
+    gap: 0.8rem;
+  }
+
+  .dashboard-grid .card {
+    padding: 1rem;
+  }
+
+  .dashboard-grid > :nth-child(3),
+  .dashboard-grid > :nth-child(4) {
+    min-height: 300px;
+  }
+
+
+  /* -----------------------------------------------
+     THRESHOLD
+     ----------------------------------------------- */
+
+  .threshold-note {
+    align-items: flex-start;
+
+    font-size: 0.72rem;
+  }
+
+}
+
+/* =========================================================
+   COMPACT SENTIMENT CARDS
+   ========================================================= */
+
+.sentiment-section > .card {
+  height: auto;
+  min-height: 0;
+  align-self: start;
+}

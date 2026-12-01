@@ -1,0 +1,1162 @@
+/* =========================================================
+   FEEDBACK PAGE
+   ========================================================= */
+
+.feedback-page {
+  width: 100%;
+  max-width: 1030px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 1rem;
+}
+
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+
+.feedback-intro {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+
+  padding: 1.45rem;
+
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+.feedback-intro-icon {
+  width: 54px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background: var(--color-primary);
+  color: #ffffff;
+
+  font-size: 0.95rem;
+  font-weight: 800;
+
+  box-shadow: 0 8px 20px rgba(31, 69, 125, 0.18);
+}
+
+
+.feedback-intro-content {
+  min-width: 0;
+}
+
+
+.feedback-eyebrow {
+  display: block;
+
+  margin-bottom: 0.3rem;
+
+  color: var(--color-primary);
+
+  font-size: 0.7rem;
+  font-weight: 800;
+
+  letter-spacing: 0.16em;
+}
+
+
+.feedback-intro h1 {
+  margin: 0 0 0.35rem;
+
+  color: var(--color-text);
+
+  font-size: clamp(1.55rem, 3vw, 1.9rem);
+  line-height: 1.15;
+}
+
+
+.feedback-intro-content p {
+  margin: 0.2rem 0;
+
+  color: var(--color-muted);
+
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+
+/* =========================================================
+   ANONYMOUS BANNER
+   ========================================================= */
+
+.feedback-anonymous-banner {
+  grid-column: 1 / -1;
+
+  display: flex;
+  align-items: center;
+
+  gap: 0.8rem;
+
+  padding: 0.8rem 0.9rem;
+
+  background: rgba(31, 122, 92, 0.07);
+
+  border: 1px solid rgba(31, 122, 92, 0.2);
+
+  border-radius: 11px;
+}
+
+
+.feedback-lock {
+  width: 36px;
+  height: 36px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: var(--color-surface);
+
+  box-shadow: var(--shadow-sm);
+
+  font-size: 1rem;
+}
+
+
+.feedback-anonymous-banner div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+
+.feedback-anonymous-banner strong {
+  color: var(--color-success);
+
+  font-size: 0.84rem;
+}
+
+
+.feedback-anonymous-banner span {
+  color: var(--color-muted);
+
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+
+.feedback-section {
+  padding: 1.4rem;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+.feedback-section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  margin-bottom: 1.15rem;
+}
+
+
+.feedback-section-header h2 {
+  margin: 0 0 0.25rem;
+
+  color: var(--color-text);
+
+  font-size: 1rem;
+}
+
+
+.feedback-section-header p {
+  margin: 0;
+
+  color: var(--color-muted);
+
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+
+.required-badge,
+.optional-badge,
+.progress-badge {
+  flex-shrink: 0;
+
+  padding: 0.42rem 0.65rem;
+
+  border-radius: 999px;
+
+  background: var(--color-bg);
+
+  color: var(--color-muted);
+
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+
+.progress-badge {
+  color: var(--color-primary);
+}
+
+
+/* =========================================================
+   FACULTY / COURSE FIELDS
+   ========================================================= */
+
+.feedback-fields-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 1rem;
+}
+
+
+.feedback-field {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+.feedback-field label {
+  margin-bottom: 0.45rem;
+
+  color: var(--color-text);
+
+  font-size: 0.78rem;
+  font-weight: 750;
+}
+
+
+.feedback-field label span {
+  margin-left: 0.2rem;
+
+  color: var(--color-danger, #c74747);
+}
+
+
+.feedback-field select,
+.feedback-field textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  outline: none;
+
+  font-family: inherit;
+}
+
+
+.feedback-field select {
+  min-height: 48px;
+
+  padding: 0 0.85rem;
+
+  font-size: 0.84rem;
+
+  cursor: pointer;
+}
+
+
+.feedback-field textarea {
+  min-height: 135px;
+
+  padding: 0.85rem;
+
+  resize: vertical;
+
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+
+.feedback-field select:focus,
+.feedback-field textarea:focus {
+  border-color: var(--color-primary);
+
+  box-shadow:
+    0 0 0 3px
+    rgba(31, 69, 125, 0.08);
+}
+
+
+.feedback-field select:disabled {
+  cursor: not-allowed;
+
+  background: var(--color-bg);
+
+  color: var(--color-muted);
+}
+
+
+.feedback-field textarea::placeholder {
+  color: #9aabc1;
+}
+
+
+.readonly-field {
+  min-height: 48px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 0.85rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+
+  background: var(--color-bg);
+
+  color: var(--color-muted);
+
+  font-size: 0.84rem;
+}
+
+
+.add-faculty-link {
+  width: fit-content;
+
+  margin-top: 0.45rem;
+
+  padding: 0;
+
+  border: 0;
+
+  background: transparent;
+
+  color: var(--color-primary);
+
+  font-family: inherit;
+
+  font-size: 0.72rem;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.add-faculty-link:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   ASSIGNMENT INFORMATION
+   ========================================================= */
+
+.assignment-info {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 0.65rem;
+
+  margin-top: 0.9rem;
+
+  padding: 0.75rem;
+
+  background: var(--color-bg);
+
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+}
+
+
+.assignment-info div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.15rem;
+}
+
+
+.assignment-info span {
+  color: var(--color-muted);
+
+  font-size: 0.65rem;
+}
+
+
+.assignment-info strong {
+  color: var(--color-text);
+
+  font-size: 0.76rem;
+}
+
+
+/* =========================================================
+   ALREADY SUBMITTED
+   ========================================================= */
+
+.already-submitted {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 0.65rem;
+
+  margin-top: 0.85rem;
+
+  padding: 0.75rem 0.85rem;
+
+  background: rgba(31, 122, 92, 0.06);
+
+  border: 1px solid rgba(31, 122, 92, 0.18);
+
+  border-radius: 9px;
+}
+
+
+.already-submitted > span {
+  width: 23px;
+  height: 23px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: var(--color-success);
+  color: #ffffff;
+
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+
+.already-submitted strong {
+  display: block;
+
+  color: var(--color-success);
+
+  font-size: 0.76rem;
+}
+
+
+.already-submitted p {
+  margin: 0.15rem 0 0;
+
+  color: var(--color-muted);
+
+  font-size: 0.72rem;
+}
+
+
+/* =========================================================
+   RATING PROGRESS
+   ========================================================= */
+
+.rating-progress {
+  margin-bottom: 1rem;
+}
+
+
+.rating-progress-track {
+  width: 100%;
+  height: 5px;
+
+  overflow: hidden;
+
+  border-radius: 999px;
+
+  background: var(--color-bg);
+}
+
+
+.rating-progress-fill {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background: var(--color-primary);
+
+  transition: width 0.25s ease;
+}
+
+
+/* =========================================================
+   RATING GRID
+   ========================================================= */
+
+.rating-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 0.7rem;
+}
+
+
+.rating-card {
+  min-width: 0;
+
+  padding: 0.9rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+
+  background: var(--color-surface);
+
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+
+.rating-card:hover {
+  border-color:
+    rgba(31, 69, 125, 0.28);
+
+  box-shadow:
+    0 5px 15px
+    rgba(15, 30, 50, 0.04);
+}
+
+
+.rating-card-error {
+  border-color:
+    var(--color-danger, #c74747);
+}
+
+
+.rating-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 0.5rem;
+
+  margin-bottom: 0.75rem;
+}
+
+
+.rating-card-header h3 {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: 0.8rem;
+}
+
+
+.rating-card-header h3 span {
+  margin-left: 0.18rem;
+
+  color: var(--color-danger, #c74747);
+}
+
+
+.rating-card-header p {
+  margin: 0.18rem 0 0;
+
+  color: var(--color-muted);
+
+  font-size: 0.67rem;
+  line-height: 1.35;
+}
+
+
+.selected-rating {
+  flex-shrink: 0;
+
+  padding: 0.28rem 0.45rem;
+
+  border-radius: 999px;
+
+  background: rgba(31, 69, 125, 0.08);
+
+  color: var(--color-primary);
+
+  font-size: 0.65rem;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   RATING OPTIONS
+   ========================================================= */
+
+.rating-options {
+  display: flex;
+
+  gap: 0.45rem;
+}
+
+
+.rating-option {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+
+  background: var(--color-surface);
+
+  color: var(--color-muted);
+
+  font-family: inherit;
+
+  font-size: 0.78rem;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+
+.rating-option:hover {
+  border-color: var(--color-primary);
+
+  color: var(--color-primary);
+
+  transform: translateY(-1px);
+}
+
+
+.rating-option.selected {
+  border-color: var(--color-primary);
+
+  background: var(--color-primary);
+
+  color: #ffffff;
+
+  box-shadow:
+    0 5px 12px
+    rgba(31, 69, 125, 0.2);
+}
+
+
+.rating-option:focus-visible {
+  outline: 3px solid
+    rgba(31, 69, 125, 0.15);
+
+  outline-offset: 2px;
+}
+
+
+/* =========================================================
+   RATING GUIDE
+   ========================================================= */
+
+.rating-guide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 1.25rem;
+
+  margin-top: 0.9rem;
+  padding-top: 0.8rem;
+
+  border-top: 1px solid var(--color-border);
+
+  color: var(--color-text);
+
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+
+.rating-guide span {
+  display: flex;
+  align-items: center;
+
+  gap: 0.25rem;
+}
+
+
+.rating-guide small {
+  color: var(--color-muted);
+
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   COMMENTS
+   ========================================================= */
+
+.comments-section {
+  padding-bottom: 1.25rem;
+}
+
+
+.comment-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  margin-top: 0.4rem;
+
+  color: var(--color-muted);
+
+  font-size: 0.68rem;
+}
+
+
+.comment-meta span:last-child {
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   ERRORS
+   ========================================================= */
+
+.input-error {
+  border-color:
+    var(--color-danger, #c74747) !important;
+}
+
+
+.field-error {
+  display: block;
+
+  margin-top: 0.35rem;
+
+  color: var(--color-danger, #c74747);
+
+  font-size: 0.68rem;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.feedback-status {
+  padding: 0.75rem 0.9rem;
+
+  border-radius: 9px;
+
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+
+.feedback-status.success {
+  background: rgba(31, 122, 92, 0.08);
+
+  border: 1px solid rgba(31, 122, 92, 0.2);
+
+  color: var(--color-success);
+}
+
+
+.feedback-status.info {
+  background: rgba(31, 69, 125, 0.07);
+
+  border: 1px solid rgba(31, 69, 125, 0.15);
+
+  color: var(--color-primary);
+}
+
+
+.feedback-status.error {
+  background: rgba(199, 71, 71, 0.07);
+
+  border: 1px solid rgba(199, 71, 71, 0.18);
+
+  color: var(--color-danger, #c74747);
+}
+
+
+/* =========================================================
+   SUBMIT AREA
+   ========================================================= */
+
+.feedback-submit-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  padding: 0.25rem 0 0.5rem;
+}
+
+
+.submit-feedback-btn {
+  min-height: 48px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0.75rem;
+
+  padding: 0 1.15rem;
+
+  border: 0;
+  border-radius: 9px;
+
+  background: var(--color-primary);
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 0.78rem;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 16px
+    rgba(31, 69, 125, 0.18);
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    opacity 0.15s ease;
+}
+
+
+.submit-feedback-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 9px 20px
+    rgba(31, 69, 125, 0.22);
+}
+
+
+.submit-feedback-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+.submit-feedback-btn:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+
+  box-shadow: none;
+}
+
+
+.submit-feedback-btn span {
+  font-size: 1rem;
+}
+
+
+.submit-privacy {
+  display: flex;
+  align-items: center;
+
+  gap: 0.4rem;
+
+  color: var(--color-muted);
+
+  font-size: 0.7rem;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.feedback-footer {
+  padding: 0.8rem 0 1.25rem;
+
+  border-top: 1px solid var(--color-border);
+
+  color: var(--color-muted);
+
+  text-align: center;
+
+  font-size: 0.7rem;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.feedback-loading {
+  min-height: 300px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 2rem;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+
+  text-align: center;
+}
+
+
+.feedback-loading-spinner {
+  width: 28px;
+  height: 28px;
+
+  margin-bottom: 0.8rem;
+
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+
+  border-radius: 50%;
+
+  animation:
+    feedback-spin 0.8s linear infinite;
+}
+
+
+.feedback-loading h3 {
+  margin: 0 0 0.25rem;
+
+  color: var(--color-text);
+
+  font-size: 0.9rem;
+}
+
+
+.feedback-loading p {
+  margin: 0;
+
+  color: var(--color-muted);
+
+  font-size: 0.75rem;
+}
+
+
+@keyframes feedback-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .feedback-page {
+    max-width: 100%;
+  }
+
+  .feedback-fields-grid,
+  .rating-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .assignment-info {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .feedback-intro {
+    grid-template-columns: 1fr;
+
+    padding: 1rem;
+  }
+
+
+  .feedback-intro-icon {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 11px;
+  }
+
+
+  .feedback-intro h1 {
+    font-size: 1.4rem;
+  }
+
+
+  .feedback-intro-content p {
+    font-size: 0.78rem;
+  }
+
+
+  .feedback-anonymous-banner {
+    align-items: flex-start;
+
+    padding: 0.7rem;
+  }
+
+
+  .feedback-section {
+    padding: 1rem;
+  }
+
+
+  .feedback-section-header {
+    flex-direction: column;
+  }
+
+
+  .required-badge,
+  .optional-badge,
+  .progress-badge {
+    align-self: flex-start;
+  }
+
+
+  .assignment-info {
+    grid-template-columns: 1fr;
+  }
+
+
+  .rating-guide {
+    justify-content: flex-start;
+
+    gap: 0.65rem;
+
+    flex-wrap: wrap;
+  }
+
+
+  .rating-options {
+    gap: 0.4rem;
+  }
+
+
+  .rating-option {
+    width: 36px;
+    height: 36px;
+  }
+
+
+  .comment-meta {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 0.2rem;
+  }
+
+
+  .feedback-submit-area {
+    align-items: stretch;
+
+    flex-direction: column;
+  }
+
+
+  .submit-feedback-btn {
+    width: 100%;
+  }
+
+
+  .submit-privacy {
+    justify-content: center;
+
+    text-align: center;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+  .rating-options {
+    justify-content: space-between;
+  }
+
+
+  .rating-option {
+    width: 34px;
+    height: 34px;
+  }
+
+
+  .rating-guide {
+    font-size: 0.65rem;
+  }
+
+
+  .rating-guide small {
+    font-size: 0.58rem;
+  }
+
+}

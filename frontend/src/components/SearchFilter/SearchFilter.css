@@ -1,0 +1,229 @@
+/* =========================================================
+   SEARCH & COMPARE
+   ========================================================= */
+
+.search-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Filter card */
+.search-page > .card:first-child {
+  overflow: hidden;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 1.15rem;
+  align-items: end;
+}
+
+.filter-grid .form-field {
+  margin-bottom: 1rem;
+}
+
+.filter-grid .form-field:last-child {
+  margin-bottom: 1rem;
+}
+
+/* Rating range */
+.rating-range-field {
+  min-width: 0;
+}
+
+.rating-range-field label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.range-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-top: 0.25rem;
+}
+
+.range-inputs input[type="range"] {
+  width: 100%;
+  height: 5px;
+  margin: 0.35rem 0;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+/* Clear button */
+.filter-clear-field {
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.filter-clear-field .btn {
+  min-width: 120px;
+}
+
+/* Results */
+.search-page > .card:nth-child(2) {
+  overflow: hidden;
+}
+
+.search-page .table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+}
+
+.search-page .data-table {
+  min-width: 620px;
+}
+
+.search-page .data-table th,
+.search-page .data-table td {
+  padding: 0.75rem 0.7rem;
+}
+
+.search-page .data-table th {
+  font-size: 0.69rem;
+}
+
+.search-page .data-table td {
+  font-size: 0.83rem;
+}
+
+.search-page .name-cell {
+  gap: 0.55rem;
+}
+
+.search-page .avatar-badge {
+  width: 32px;
+  height: 32px;
+  font-size: 0.66rem;
+}
+
+/* =========================================================
+   FACULTY COMPARISON
+   ========================================================= */
+
+.compare-selectors {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.1rem;
+}
+
+.compare-selectors select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+  padding: 0.65rem 0.8rem;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-size: 0.88rem;
+  outline: none;
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+.compare-selectors select:hover {
+  border-color: #b9c6d8;
+}
+
+.compare-selectors select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(31, 75, 143, 0.1);
+}
+
+.compare-vs {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--color-primary-tint);
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+/* Comparison table */
+.compare-table {
+  min-width: 620px !important;
+}
+
+.compare-table th:not(:first-child),
+.compare-table td:not(:first-child) {
+  text-align: center;
+}
+
+.compare-table tbody tr:hover td {
+  background: var(--color-primary-tint);
+}
+
+.compare-table .compare-overall-row {
+  background: var(--color-bg);
+}
+
+.compare-table .compare-overall-row td {
+  font-weight: 800;
+  color: var(--color-ink);
+}
+
+/* Empty comparison message */
+.compare-selectors + .table-empty-note {
+  margin: 0.5rem 0 0;
+  padding: 1.25rem;
+  text-align: center;
+  border: 1px dashed var(--color-border);
+  border-radius: 10px;
+  background: var(--color-bg);
+}
+
+/* Responsive */
+@media (max-width: 950px) {
+  .filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-clear-field .btn {
+    width: 100%;
+  }
+
+  .compare-selectors {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-vs {
+    width: 100%;
+    height: 28px;
+    border-radius: 8px;
+  }
+
+  .search-page .card {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .search-page .data-table {
+    min-width: 580px;
+  }
+
+  .compare-table {
+    min-width: 580px !important;
+  }
+}

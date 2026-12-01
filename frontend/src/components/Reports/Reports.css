@@ -1,0 +1,759 @@
+/* =========================================================
+   REPORTS & ANALYTICS
+   ========================================================= */
+
+.reports-page {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 1.15rem;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.reports-toolbar {
+  display: flex;
+
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  margin-bottom: 0.15rem;
+}
+
+.reports-toolbar h2 {
+  margin: 0 0 0.25rem;
+
+  font-size:
+    clamp(1.45rem, 3vw, 1.8rem);
+}
+
+.reports-subtitle {
+  margin: 0;
+
+  color: var(--color-muted);
+
+  font-size: 0.85rem;
+}
+
+.reports-toolbar-actions {
+  display: flex;
+
+  gap: 0.65rem;
+
+  flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   REPORT SUMMARY STRIP
+   ========================================================= */
+
+.report-summary-strip {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 0.75rem;
+}
+
+.report-summary-item {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 0.75rem;
+
+  min-width: 0;
+
+  padding: 0.8rem 0.95rem;
+
+  border: 1px solid var(--color-border);
+
+  border-radius: 10px;
+
+  background: var(--color-surface);
+}
+
+.report-summary-item span {
+  color: var(--color-muted);
+
+  font-size: 0.72rem;
+
+  line-height: 1.3;
+}
+
+.report-summary-item strong {
+  color: var(--color-text);
+
+  font-size: 1rem;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   REPORT GRID
+   ========================================================= */
+
+.reports-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 1rem;
+}
+
+.reports-grid > * {
+  min-width: 0;
+}
+
+.reports-grid .card {
+  min-width: 0;
+
+  overflow: hidden;
+
+  padding: 1.2rem;
+}
+
+.reports-grid .card-header {
+  margin-bottom: 0.9rem;
+
+  padding-bottom: 0.8rem;
+}
+
+.reports-grid .card-title {
+  font-size: 1rem;
+}
+
+.reports-grid .card-subtitle {
+  font-size: 0.78rem;
+}
+
+
+/* =========================================================
+   SUMMARY LIST
+   ========================================================= */
+
+.summary-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 0.65rem;
+
+  margin: 0;
+
+  padding: 0;
+
+  list-style: none;
+}
+
+.summary-list li {
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.6rem;
+
+  min-height: 46px;
+
+  padding: 0.65rem 0.75rem;
+
+  border: 1px solid var(--color-border);
+
+  border-radius: 9px;
+
+  background: var(--color-bg);
+
+  color: var(--color-text);
+
+  font-size: 0.82rem;
+
+  line-height: 1.35;
+}
+
+.summary-list li > span:last-child {
+  min-width: 0;
+}
+
+.summary-list .tag {
+  margin-right: 0.15rem;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   TABLES
+   ========================================================= */
+
+.reports-grid .table-scroll {
+  width: 100%;
+
+  overflow-x: auto;
+
+  overflow-y: hidden;
+
+  scrollbar-width: thin;
+}
+
+.reports-grid .data-table {
+  min-width: 520px;
+
+  width: 100%;
+}
+
+.reports-grid .data-table th,
+.reports-grid .data-table td {
+  padding: 0.7rem 0.65rem;
+}
+
+.reports-grid .data-table th {
+  font-size: 0.69rem;
+}
+
+.reports-grid .data-table td {
+  font-size: 0.8rem;
+}
+
+
+/* =========================================================
+   FACULTY NAME
+   ========================================================= */
+
+.reports-grid .name-cell {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 0.55rem;
+
+  white-space: nowrap;
+}
+
+.reports-grid .avatar-badge {
+  width: 31px;
+  height: 31px;
+
+  font-size: 0.66rem;
+}
+
+
+/* =========================================================
+   TREND CHART
+   ========================================================= */
+
+.reports-grid .recharts-responsive-container {
+  margin-top: 0.25rem;
+}
+
+
+/* =========================================================
+   SENTIMENT REPORT
+   ========================================================= */
+
+.sentiment-report-summary {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 0.55rem;
+
+  margin-bottom: 1rem;
+}
+
+.sentiment-report-item {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 82px;
+
+  padding: 0.65rem 0.5rem;
+
+  border: 1px solid var(--color-border);
+
+  border-radius: 9px;
+
+  background: var(--color-bg);
+
+  text-align: center;
+}
+
+.sentiment-report-item span {
+  font-size: 0.68rem;
+
+  font-weight: 750;
+
+  color: var(--color-muted);
+}
+
+.sentiment-report-item strong {
+  margin-top: 0.2rem;
+
+  font-size: 1.15rem;
+
+  line-height: 1.1;
+}
+
+.sentiment-report-item small {
+  margin-top: 0.15rem;
+
+  color: var(--color-muted);
+
+  font-size: 0.66rem;
+}
+
+.sentiment-positive strong {
+  color: var(--color-success);
+}
+
+.sentiment-negative strong {
+  color: var(--color-danger, #c74747);
+}
+
+.sentiment-mixed strong {
+  color: var(--color-warning, #b87a16);
+}
+
+.sentiment-neutral strong {
+  color: #65758b;
+}
+
+
+/* =========================================================
+   EMPTY TABLE
+   ========================================================= */
+
+.table-empty-note {
+  margin: 0;
+
+  padding: 1rem;
+
+  color: var(--color-muted);
+
+  font-size: 0.8rem;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   PRINT HEADER
+   ========================================================= */
+
+.print-report-header {
+  margin-bottom: 0.5rem;
+
+  padding-bottom: 1rem;
+
+  border-bottom: 2px solid #1f457d;
+}
+
+.print-brand {
+  display: flex;
+
+  align-items: baseline;
+
+  gap: 0.5rem;
+
+  margin-bottom: 0.75rem;
+}
+
+.print-brand strong {
+  font-size: 1.25rem;
+}
+
+.print-brand span {
+  color: #65758b;
+
+  font-size: 0.75rem;
+}
+
+.print-report-header h2 {
+  margin: 0 0 0.25rem;
+
+  font-size: 1.35rem;
+}
+
+.print-report-header p {
+  margin: 0;
+
+  color: #65758b;
+
+  font-size: 0.75rem;
+}
+
+
+/* =========================================================
+   REPORT FOOTER
+   ========================================================= */
+
+.report-footer {
+  margin-top: 0.25rem;
+
+  padding-top: 0.75rem;
+
+  border-top: 1px solid var(--color-border);
+
+  color: var(--color-muted);
+
+  font-size: 0.7rem;
+
+  line-height: 1.4;
+}
+
+.report-footer p {
+  margin: 0 0 0.15rem;
+}
+
+
+/* =========================================================
+   PRINT HELPERS
+   ========================================================= */
+
+.print-only {
+  display: none;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1050px) {
+
+  .report-summary-strip {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .reports-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .reports-toolbar {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .reports-toolbar-actions {
+    width: 100%;
+  }
+
+  .reports-toolbar-actions .btn {
+    flex: 1;
+  }
+
+  .report-summary-strip {
+    grid-template-columns: 1fr;
+
+    gap: 0.65rem;
+  }
+
+  .reports-grid {
+    gap: 0.8rem;
+  }
+
+  .reports-grid .card {
+    padding: 1rem;
+  }
+
+  .sentiment-report-summary {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .summary-list li {
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .reports-toolbar-actions {
+    flex-direction: column;
+  }
+
+  .reports-toolbar-actions .btn {
+    width: 100%;
+  }
+
+  .reports-grid .data-table {
+    min-width: 500px;
+  }
+
+  .sentiment-report-summary {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================================
+   PRINT / SAVE AS PDF
+   ========================================================= */
+
+@media print {
+
+  @page {
+    size: A4 portrait;
+
+    margin: 12mm;
+  }
+
+
+  /* Hide application navigation/buttons */
+
+  .no-print {
+    display: none !important;
+  }
+
+
+  .print-only {
+    display: block !important;
+  }
+
+
+  /* Page */
+
+  .reports-page {
+    display: block;
+
+    width: 100%;
+
+    gap: 0;
+
+    color: #10182b;
+
+    background: #ffffff;
+  }
+
+
+  /* Header */
+
+  .reports-toolbar {
+    display: none;
+  }
+
+
+  .print-report-header {
+    display: block !important;
+  }
+
+
+  /* Summary */
+
+  .report-summary-strip {
+    grid-template-columns:
+      repeat(4, 1fr);
+
+    gap: 0.5rem;
+
+    margin-bottom: 0.9rem;
+  }
+
+  .report-summary-item {
+    min-height: 55px;
+
+    padding: 0.5rem;
+
+    border-color: #d8dee7;
+
+    background: #ffffff;
+  }
+
+  .report-summary-item span {
+    color: #65758b;
+
+    font-size: 0.6rem;
+  }
+
+  .report-summary-item strong {
+    color: #10182b;
+
+    font-size: 0.8rem;
+  }
+
+
+  /* Grid */
+
+  .reports-grid {
+    display: block;
+  }
+
+
+  .reports-grid > * {
+    margin-bottom: 0.9rem;
+
+    break-inside: avoid;
+
+    page-break-inside: avoid;
+  }
+
+
+  /* Cards */
+
+  .reports-grid .card {
+    padding: 0.85rem;
+
+    border: 1px solid #d8dee7;
+
+    box-shadow: none;
+
+    background: #ffffff;
+  }
+
+
+  .reports-grid .card-header {
+    margin-bottom: 0.65rem;
+
+    padding-bottom: 0.55rem;
+  }
+
+
+  .reports-grid .card-title {
+    color: #10182b;
+
+    font-size: 0.9rem;
+  }
+
+
+  .reports-grid .card-subtitle {
+    color: #65758b;
+
+    font-size: 0.65rem;
+  }
+
+
+  /* Tables */
+
+  .reports-grid .table-scroll {
+    overflow: visible;
+  }
+
+  .reports-grid .data-table {
+    width: 100%;
+
+    min-width: 0;
+
+    table-layout: auto;
+  }
+
+  .reports-grid .data-table th,
+  .reports-grid .data-table td {
+    padding: 0.45rem;
+
+    border-color: #d8dee7;
+
+    color: #10182b;
+
+    font-size: 0.62rem;
+  }
+
+  .reports-grid .data-table th {
+    background: #f3f6fa;
+  }
+
+
+  /* Summary */
+
+  .summary-list {
+    gap: 0.4rem;
+  }
+
+  .summary-list li {
+    min-height: 34px;
+
+    padding: 0.45rem;
+
+    border-color: #d8dee7;
+
+    background: #ffffff;
+
+    color: #10182b;
+
+    font-size: 0.68rem;
+  }
+
+
+  /* Sentiment */
+
+  .sentiment-report-summary {
+    grid-template-columns:
+      repeat(4, 1fr);
+
+    gap: 0.4rem;
+  }
+
+  .sentiment-report-item {
+    min-height: 55px;
+
+    border-color: #d8dee7;
+
+    background: #ffffff;
+  }
+
+  .sentiment-report-item strong {
+    font-size: 0.85rem;
+  }
+
+  .sentiment-report-item span {
+    font-size: 0.58rem;
+  }
+
+  .sentiment-report-item small {
+    font-size: 0.55rem;
+  }
+
+
+  /* Footer */
+
+  .report-footer {
+    display: block !important;
+
+    color: #65758b;
+
+    border-color: #d8dee7;
+  }
+
+
+  /* Avoid unnecessary chart overflow */
+
+  .recharts-responsive-container {
+    max-width: 100% !important;
+  }
+
+}
